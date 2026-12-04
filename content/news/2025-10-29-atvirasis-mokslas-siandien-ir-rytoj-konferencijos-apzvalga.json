@@ -1,7 +1,9 @@
 {
   "date": "2025-10-29",
   "category": "projects",
-  "image": "",
+  "image": "/assets/uploads/news/atvirasis-mokslas-siandien-ir-rytoj-konferencijos-apzvalga.jpg",
+  "imageCredit": "RIECS-Concept",
+  "imageCreditUrl": "https://concept.riecs.eu/2025/10/29/open-science-today-and-tomorrow-charting-the-future-of-openness-trust-and-collaboration/",
   "lt": {
     "title": "Konferencijos „Atvirasis mokslas šiandien ir rytoj“ apžvalga",
     "summary": "Spalio 22 d. Vilniaus universiteto bibliotekos Mokslinės komunikacijos ir informacijos centre vyko tarptautinė konferencija „Open Science Today and Tomorrow“.",
