@@ -32,7 +32,9 @@ content:
             - { value: events, label: Renginiai }
             - { value: projects, label: Projektai }
             - { value: funding, label: Finansavimas }
-      - { name: image, label: Nuotrauka, type: image }
+      - { name: image, label: "Nuotrauka (privaloma: renginio ar organizatoriaus vaizdas, pvz. iš nuorodos puslapio, arba PMA kortelė)", type: image, required: true }
+      - { name: imageCredit, label: "Nuotraukos šaltinis (privaloma, pvz. KNOCA)", type: string, required: true }
+      - { name: imageCreditUrl, label: "Šaltinio nuoroda (puslapis, iš kurio paimta nuotrauka)", type: string }
       - name: lt
         label: Lietuviškai
         type: object
