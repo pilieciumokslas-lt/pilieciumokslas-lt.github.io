@@ -1,7 +1,9 @@
 {
   "date": "2026-10-01",
   "category": "funding",
-  "image": "",
+  "image": "/assets/uploads/news/finansavimas-eu-code-week-mazosios-dotacijos.jpg",
+  "imageCredit": "EU Code Week",
+  "imageCreditUrl": "https://codeweek.eu/blog/eu-code-week-grants-2026/",
   "lt": {
     "title": "Finansavimas: „EU Code Week“ mažosios dotacijos programavimo ir skaitmeninių įgūdžių veikloms",
     "summary": "Iki 2026 m. spalio 16 d. galima teikti paraiškas „EU Code Week“ antrojo etapo mažosioms dotacijoms: iki 9 918 Eur vienam projektui.",

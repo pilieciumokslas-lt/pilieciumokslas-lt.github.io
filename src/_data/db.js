@@ -10,6 +10,14 @@ export default function () {
     // Pinned posts first, then newest first. Posts from the same day are ordered by their optional time field.
     .sort((a, b) => !!b.pinned - !!a.pinned || `${b.date || ""} ${b.time || "12:00"}`.localeCompare(`${a.date || ""} ${a.time || "12:00"}`));
 
+  // Rule: no news post goes out without a real picture (the organiser's own visual or a PMA-branded card),
+  // with its source credited in imageCredit. The build stops if any post has no image or a missing image
+  // file, or if a post from 30 Nov 2026 onwards (when the credit field was added) has no credit.
+  const missing = news.filter((n) => !n.image || !fs.existsSync(n.image.replace(/^\//, "")) || ((n.date || "") >= "2026-11-30" && !n.imageCredit));
+  if (missing.length) {
+    throw new Error(`News posts without a real image or image credit: ${missing.map((n) => n.slug).join(", ")}. Add a picture (Nuotrauka) and its source (Nuotraukos šaltinis) in Pages CMS.`);
+  }
+
   // One page per news item per language. English pages exist only where an English title is filled in.
   const newsPages = news.flatMap((item) =>
     ["lt", "en"].filter((lang) => item[lang] && item[lang].title).map((lang) => ({ lang, item }))
