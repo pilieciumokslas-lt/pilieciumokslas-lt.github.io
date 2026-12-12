@@ -182,5 +182,13 @@
   {
     "from": "/en/services/",
     "to": "/en/about/#paslaugos"
+  },
+  {
+    "from": "/naujienos/jaunimo-pilieciu-asambleja-del-apdulkintoju/",
+    "to": "/naujienos/jaunimo-pilieciu-asambleja-del-biciu-ir-kitu-apdulkinanciu-vabzdziu/"
+  },
+  {
+    "from": "/en/news/jaunimo-pilieciu-asambleja-del-apdulkintoju/",
+    "to": "/en/news/jaunimo-pilieciu-asambleja-del-biciu-ir-kitu-apdulkinanciu-vabzdziu/"
   }
 ]
