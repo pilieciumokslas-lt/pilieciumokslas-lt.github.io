@@ -2,17 +2,17 @@
   "date": "2026-12-12",
   "time": "12:00",
   "category": "events",
-  "image": "/assets/uploads/news/sei-cs-colabs-duomenys-foto.jpg",
-  "imageCredit": "SEI (Sincerely Media, Unsplash)",
-  "imageCreditUrl": "https://www.sei.org/?p=233526",
+  "image": "/assets/uploads/news/sei-duomenys-a.jpg",
+  "imageCredit": "USEPA Environmental Protection Agency, Wikimedia Commons (public domain)",
+  "imageCreditUrl": "https://commons.wikimedia.org/wiki/File:September_18,_2013_-_Testing_water_from_the_South_Platte_River,_Denver,_CO_(9819814826).jpg",
   "lt": {
-    "title": "Sausio 26 d. internetu: kaip rinkti, tvarkyti ir naudoti piliečių mokslo duomenis",
-    "summary": "Stokholmo aplinkos institutas (SEI) kviečia į nemokamą nuotolinę diskusiją apie piliečių mokslo duomenis. 17:30-18:30 Lietuvos laiku, anglų kalba.",
+    "title": "SEI nuotolinė diskusija sausio 26 d.: kaip rinkti, tvarkyti ir naudoti piliečių mokslo duomenis",
+    "summary": "Nemokama nuotolinė Stokholmo aplinkos instituto (SEI) diskusija piliečių mokslo projektų vykdytojams. 2027 m. sausio 26 d., 17:30-18:30 Lietuvos laiku, „Zoom“, anglų kalba, būtina registracija.",
     "body": "<p>Stokholmo aplinkos institutas (SEI) tęsia nuotolinių diskusijų ciklą „CS Co-labs“, skirtą piliečių mokslo projektų vykdytojams. Penktoji diskusija skirta duomenims: kaip juos rinkti, tvarkyti ir panaudoti.</p>\n<p>Pradžioje organizatoriai trumpai pristatys, ką išmoko projektuose: FAIR duomenų principus, duomenų kategorijas, duomenų kokybę ir tai, kokie duomenys iš tikrųjų naudingi bendruomenėms ir tyrėjams. Po to dalyviai diskutuos mažose grupėse. Diskusija nebus įrašoma, bet skaidrės ir santrauka bus išsiųstos po renginio.</p>\n<h3>Pagrindinė informacija</h3>\n<ul>\n<li>Data: 2027 m. sausio 26 d. (antradienis)</li>\n<li>Laikas: 17:30-18:30 Lietuvos laiku (15:30-16:30 GMT)</li>\n<li>Vieta: internetu, „Zoom“</li>\n<li>Kalba: anglų</li>\n<li>Dalyvavimas nemokamas</li>\n<li>Registracija: <a href=\"https://forms.gle/yEjXq1YKKM7LfCS66\">registracijos forma</a></li>\n</ul>\n<p><a href=\"https://www.sei.org/?p=233526\">Renginio puslapis SEI svetainėje</a> (anglų k.)</p>"
   },
   "en": {
-    "title": "26 January online: collecting, managing and using citizen science data",
-    "summary": "The Stockholm Environment Institute (SEI) runs a free online discussion on citizen science data. 17:30-18:30 Lithuanian time, in English.",
+    "title": "SEI online discussion on 26 January: collecting, managing and using citizen science data",
+    "summary": "A free online discussion by the Stockholm Environment Institute (SEI) for people who run citizen science projects. 26 January 2027, 17:30-18:30 Lithuanian time, on Zoom, in English, registration required.",
     "body": "<p>The Stockholm Environment Institute (SEI) continues its CS Co-labs series of online discussions for people who run citizen science projects. The fifth discussion is about data: how to collect, manage and use it.</p>\n<p>It opens with a short presentation of what the organisers have learned, covering FAIR data, data categories, data quality and which data are useful to communities and researchers. Participants then discuss in breakout groups. The session will not be recorded, but slides and a summary will be shared afterwards.</p>\n<h3>Key information</h3>\n<ul>\n<li>Date: 26 January 2027 (Tuesday)</li>\n<li>Time: 17:30-18:30 Lithuanian time (15:30-16:30 GMT)</li>\n<li>Place: online, on Zoom</li>\n<li>Language: English</li>\n<li>Free of charge</li>\n<li>Registration: <a href=\"https://forms.gle/yEjXq1YKKM7LfCS66\">registration form</a></li>\n</ul>\n<p><a href=\"https://www.sei.org/?p=233526\">Event page on the SEI website</a></p>"
   }
 }
